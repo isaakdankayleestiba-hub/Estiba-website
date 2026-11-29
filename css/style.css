@@ -381,8 +381,37 @@ details[open] .close {
     line-height: 1.6;
 }
 
+.reviews {
+    margin-top: 20px;
+}
+.review:hover {
+     border-left: 6px solid #0B1F3A
+}
+.review {
+    background-color: #F3F5F8;
+    border-left: 4px solid #14B8A6;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
 
+.feedback .stars {
+    color: #14B8A6;
+    font-size: 18px;
+    margin: 0 0 5px 0;
+}
 
+.feedback .review-p {
+    margin: 0 0 8px 0;
+    line-height: 1.5;
+}
+
+.feedback .reviewer {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    font-style: bold;
+}
 
 
 
@@ -402,4 +431,13 @@ details[open] .close {
     justify-content: center;
     gap: 5px;
    }  
+   #hero {
+    padding: 50px 20px;
+   }
+   #hero h1 {
+    font-size: 30px;
+   }
+   #services {
+    padding: 10px;
+   }
 }
