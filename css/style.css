@@ -426,7 +426,39 @@ details[open] .close {
     font-weight: 700;
 }
 
+/*FAQ card*/
+.card .faq {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 6px solid #14B8A6;
+    box-shadow: 0 2px 8px #CCCCCC;
+}
 
+.cards .faq:hover {
+    border-top-color: #0B1F3A;
+}
+
+.faq h3 {
+    text-transform: uppercase;
+    margin: 0 0 10px 0;
+}
+
+.faq details {
+    background-color: #F3F5F8;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+.faq summary {
+    font-weight: 700;
+}
+
+.faq p {
+    margin: 10px 0 0 0;
+    line-height: 1.5;
+}
 
 
 /*Media Query*/
