@@ -21,6 +21,8 @@
             <a href="#booking">Book a Repair</a>
             <a href="#contact">Contact</a>
         </nav>
+        <!--links javascript-->
+        <script src="js/script.js" type="text/javascript"></script>
     </header>
     <main>
        
@@ -209,7 +211,7 @@
                     <h3>Online Booking</h3>
                     <p>Submit your repair request using simple form.</p>
 
-                    <form class="booking-form">
+                    <form class="booking-form" name="bookingForm" onsubmit="return submitBooking()">
                         <label for="name">Name:</label>
                         <input type="text" id="name" name="name" required>
 
@@ -227,6 +229,7 @@
                         <textarea name="problem" id="problem" rows="4" required></textarea>
 
                         <button type="submit" class="button">Send request</button>
+                        <p id="form-message"></p>
                     </form>
                 </div>
 

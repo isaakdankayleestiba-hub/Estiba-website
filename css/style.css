@@ -343,6 +343,12 @@ html {
     cursor: pointer;
     font-size: 16px;
 }
+
+#form-message {
+    margin-top: 15px;
+    color: #14B8A6;
+    font-weight: 700;
+}
 /*Read more services*/
 details summary {
     cursor: pointer;
